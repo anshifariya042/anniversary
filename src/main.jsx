@@ -15,7 +15,7 @@ const CONFIG = {
     { year: "2025", src: "/photos/memory-5.webp", caption: "My favourite place is beside you." },
     { year: "2026", src: "/photos/memory-6.webp", caption: "Still making our favourite memories." }
   ],
-  letter: `To My Favourite Person, My Love ❤️
+  letter: `To My Love, ❤️
 
 Hey, my man!
 
