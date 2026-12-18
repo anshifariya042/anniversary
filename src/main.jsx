@@ -9,7 +9,7 @@ const CONFIG = {
   startDate: "2021-12-26", // Change this to your real anniversary date (YYYY-MM-DD)
   photos: [
     { year: "2021", src: "/photos/memory-1.webp", caption: "The beginning of our beautiful story." },
-    { year: "2022", src: "/photos/memory-2.jpeg", caption: "" }, 
+    { year: "2022", src: "/photos/memory-2.jpeg", caption: "Anees Riya😘" }, 
     { year: "2023", src: "/photos/memory-3.webp", caption: "A little moment, a forever memory." },
     { year: "2024", src: "/photos/memory-4.jpeg", caption: "Every moment with you feels special." },
     { year: "2025", src: "/photos/memory-5.webp", caption: "My favourite place is beside you." },
@@ -133,12 +133,11 @@ function App() {
         <div className="final-flower">❀</div>
         <p className="eyebrow">AND MY FAVOURITE CHAPTER IS...</p>
         <h1>Still <em>us.</em></h1>
-        <p className="script">No matter how many years pass, I hope we never stop finding magic in the little things.</p>
-        <div className="counter"><strong>{daysTogether() ?? "∞"}</strong><span>days of our story so far</span></div>
+        <p className="script">"Five years down, forever to go. And if I had to live this life a thousand times, I'd still find my way back to you." ❤️.</p>
         <button className="primary" onClick={() => setSecret(!secret)}>{secret ? "You already have my heart ♥" : "One last secret..."}</button>
         {secret && <div className="secret-message">If I had to live this life all over again, I'd look for you in every lifetime. I love you, today and always. ❤️</div>}
-        <p className="signature">Made with all my love,<br /><strong>{CONFIG.yourName}</strong></p>
-        <button className="text-button" onClick={() => { setStage(0); setLetterOpen(false); setSecret(false); }}>Replay our little story ↺</button>
+        <p className="signature">Made with all my love,<br /><strong>{CONFIG.riya}</strong></p>
+        <button className="text-button" onClick={() => { setStage(0); setLetterOpen(false); setSecret(false); }}>↺</button>
       </section>}
       {stage > 0 && <button className="back" onClick={back}>← Back</button>}
       <footer>made with ♡, just for you</footer>
