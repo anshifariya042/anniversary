@@ -9,7 +9,7 @@ const CONFIG = {
   startDate: "2021-12-26", // Change this to your real anniversary date (YYYY-MM-DD)
   photos: [
     { year: "2021", src: "/photos/memory-1.webp", caption: "The beginning of our beautiful story." },
-    { year: "", src: "", caption: "" }, // Intentionally blank memory slot
+    { year: "2022", src: "/photos/memory-2.jpeg", caption: "" }, 
     { year: "2023", src: "/photos/memory-3.webp", caption: "A little moment, a forever memory." },
     { year: "2024", src: "/photos/memory-4.jpeg", caption: "Every moment with you feels special." },
     { year: "2025", src: "/photos/memory-5.webp", caption: "My favourite place is beside you." },
