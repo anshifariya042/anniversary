@@ -9,7 +9,7 @@ const CONFIG = {
   startDate: "2021-12-26", // Change this to your real anniversary date (YYYY-MM-DD)
   photos: [
     { year: "2021", src: "/photos/memory-1.webp", caption: "The beginning of our beautiful story." },
-    { year: "2022", src: "/photos/memory-2.jpeg", caption: "Anees Riya😘" }, 
+    { year: "2022", src: "/photos/memory-2.jpeg", caption: "Just us, always" }, 
     { year: "2023", src: "/photos/memory-3.webp", caption: "A little moment, a forever memory." },
     { year: "2024", src: "/photos/memory-4.jpeg", caption: "Every moment with you feels special." },
     { year: "2025", src: "/photos/memory-5.webp", caption: "My favourite place is beside you." },
@@ -44,7 +44,7 @@ function daysTogether() {
 
 function App() {
   const [stage, setStage] = useState(0);
-  const [musicOn, setMusicOn] = useState(false);
+  // const [musicOn, setMusicOn] = useState(false);
   const [letterOpen, setLetterOpen] = useState(false);
   const [secret, setSecret] = useState(false);
   const [hearts, setHearts] = useState([]);
@@ -71,10 +71,10 @@ function App() {
       <div className="ambient" aria-hidden="true">
         {hearts.map((h) => <span key={h.id} style={{ left: h.left, animationDelay: h.delay, animationDuration: h.duration, fontSize: h.size }}>♥</span>)}
       </div>
-      <button className="music" onClick={() => setMusicOn(!musicOn)} aria-label="Toggle music">
+      {/* <button className="music" onClick={() => setMusicOn(!musicOn)} aria-label="Toggle music">
         {musicOn ? "♫ Music on" : "♫ Music"}
       </button>
-      {musicOn && <div className="music-note">Add your song in public/music.mp3 and connect it in src/main.jsx.</div>}
+      {musicOn && <div className="music-note">Add your song in public/music.mp3 and connect it in src/main.jsx.</div>} */}
 
       {stage === 0 && <section className="screen hero">
         <div className="eyebrow">A LITTLE SOMETHING FOR YOU</div>
